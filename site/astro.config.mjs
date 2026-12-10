@@ -45,6 +45,7 @@ export default defineConfig({
   integrations: [
     casoonPages({
       name: 'fragment-renderer',
+      casoon: { path: '/astro-enterprise/', label: 'Astro für Unternehmen' },
       description:
         'Renders Astro components outside of Astro pages: HTML fragments for HTMX, email, OG cards and CMS blocks, on Node.js and edge runtimes.',
       tagline: 'Render Astro components anywhere',

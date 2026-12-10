@@ -14,6 +14,7 @@ contain breaking changes.
 ### Changed
 
 - **Pages:** the project site uses the current shared theme (0.27.0) and ends with a link to the
+- **Pages:** the footer links the matching CASOON service page.
   quickstart.
 - **Contributors:** the Pages workflow takes the pnpm version from `packageManager` only, so the
   site deploys again.
